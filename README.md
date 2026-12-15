@@ -6,6 +6,7 @@ A responsive, single-page portfolio built with HTML, CSS and vanilla JavaScript.
 - `index.html` — page structure and portfolio content
 - `profile.css` — responsive visual design
 - `script.js` — mobile navigation, reveal animations, and current year
+- `certificates/` — original certificate PDFs and preview images
 - `profile.webp` — profile photograph
 
 ## Run locally
